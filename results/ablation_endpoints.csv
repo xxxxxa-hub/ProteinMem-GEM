@@ -1,0 +1,81 @@
+method,protein,rep,best_score
+w/o EK,avGFP,1,3.9474308490753174
+w/o EK,avGFP,2,3.9551842212677
+w/o EK,avGFP,3,3.9753754138946533
+w/o EK,avGFP,4,3.945131778717041
+w/o EK,avGFP,5,3.9471309185028076
+w/o EK,Ube4b,1,5.513370990753174
+w/o EK,Ube4b,2,4.2998127937316895
+w/o EK,Ube4b,3,5.426636695861816
+w/o EK,Ube4b,4,5.294593334197998
+w/o EK,Ube4b,5,5.833676338195801
+w/o EK,GB1,1,2.562213897705078
+w/o EK,GB1,2,3.470569610595703
+w/o EK,GB1,3,2.194265604019165
+w/o EK,GB1,4,2.5156872272491455
+w/o EK,GB1,5,2.562213897705078
+w/o EK,Bgl3,1,1.194780707359314
+w/o EK,Bgl3,2,1.6540321111679077
+w/o EK,Bgl3,3,1.9533592462539673
+w/o EK,Bgl3,4,1.5779317617416382
+w/o EK,Bgl3,5,2.005505323410034
+w/o debate,avGFP,1,3.982593536376953
+w/o debate,avGFP,2,3.9351089000701904
+w/o debate,avGFP,3,3.939511775970459
+w/o debate,avGFP,4,3.9620862007141113
+w/o debate,avGFP,5,3.951653003692627
+w/o debate,Ube4b,1,5.672760486602783
+w/o debate,Ube4b,2,5.420571327209473
+w/o debate,Ube4b,3,5.254366397857666
+w/o debate,Ube4b,4,6.034573078155518
+w/o debate,Ube4b,5,5.97324275970459
+w/o debate,GB1,1,2.562213897705078
+w/o debate,GB1,2,2.562213897705078
+w/o debate,GB1,3,2.562213897705078
+w/o debate,GB1,4,2.562213659286499
+w/o debate,GB1,5,2.562213897705078
+w/o debate,Bgl3,1,1.5740673542022705
+w/o debate,Bgl3,2,1.8196319341659546
+w/o debate,Bgl3,3,1.691530466079712
+w/o debate,Bgl3,4,1.9442611932754517
+w/o debate,Bgl3,5,2.17582106590271
+w/o round-robin,avGFP,1,3.9463915824890137
+w/o round-robin,avGFP,2,3.9326393604278564
+w/o round-robin,avGFP,3,3.953427791595459
+w/o round-robin,avGFP,4,3.9279074668884277
+w/o round-robin,avGFP,5,3.94389009475708
+w/o round-robin,Ube4b,1,5.739619731903076
+w/o round-robin,Ube4b,2,4.460067272186279
+w/o round-robin,Ube4b,3,5.833676338195801
+w/o round-robin,Ube4b,4,5.225604057312012
+w/o round-robin,Ube4b,5,4.0009965896606445
+w/o round-robin,GB1,1,2.5156872272491455
+w/o round-robin,GB1,2,2.5156872272491455
+w/o round-robin,GB1,3,2.194265604019165
+w/o round-robin,GB1,4,1.8440097570419312
+w/o round-robin,GB1,5,2.5156872272491455
+w/o round-robin,Bgl3,1,1.807969093322754
+w/o round-robin,Bgl3,2,1.7058185338974
+w/o round-robin,Bgl3,3,1.7058185338974
+w/o round-robin,Bgl3,4,1.8196319341659546
+w/o round-robin,Bgl3,5,2.22745943069458
+w/o visitation count,avGFP,1,3.9609546661376953
+w/o visitation count,avGFP,2,3.9372305870056152
+w/o visitation count,avGFP,3,3.9679908752441406
+w/o visitation count,avGFP,4,3.9745566844940186
+w/o visitation count,avGFP,5,3.959444522857666
+w/o visitation count,Ube4b,1,5.343463897705078
+w/o visitation count,Ube4b,2,3.9105544090270996
+w/o visitation count,Ube4b,3,3.867682695388794
+w/o visitation count,Ube4b,4,4.512105941772461
+w/o visitation count,Ube4b,5,7.447813510894775
+w/o visitation count,GB1,1,2.562213897705078
+w/o visitation count,GB1,2,2.562213897705078
+w/o visitation count,GB1,3,2.562213659286499
+w/o visitation count,GB1,4,2.562213897705078
+w/o visitation count,GB1,5,2.562213897705078
+w/o visitation count,Bgl3,1,2.17582106590271
+w/o visitation count,Bgl3,2,1.3349279165267944
+w/o visitation count,Bgl3,3,2.0795602798461914
+w/o visitation count,Bgl3,4,2.005505323410034
+w/o visitation count,Bgl3,5,1.9533592462539673

@@ -1,0 +1,21 @@
+# Secrets -- NEVER commit
+.env
+.env.*
+!.env.example
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Fresh runs produced by ./run_proteinmem.sh
+runs/
+
+# OS
+.DS_Store
+
+# Downloaded release assets and local environments
+/reward_models/
+/reward_models.tar.gz
+/.venv/

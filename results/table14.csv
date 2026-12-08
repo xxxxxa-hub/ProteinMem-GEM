@@ -1,0 +1,25 @@
+method,protein,n,mean,sample_sd
+ProteinMem,avGFP,5,3.952,0.012
+ProteinMem,Ube4b,5,5.769,0.453
+ProteinMem,GB1,5,2.553,0.021
+ProteinMem,Bgl3,5,2.105,0.102
+w/o EK,avGFP,5,3.954,0.013
+w/o EK,Ube4b,5,5.274,0.580
+w/o EK,GB1,5,2.661,0.478
+w/o EK,Bgl3,5,1.677,0.327
+w/o debate,avGFP,5,3.954,0.019
+w/o debate,Ube4b,5,5.671,0.339
+w/o debate,GB1,5,2.562,0.000
+w/o debate,Bgl3,5,1.841,0.233
+w/o round-robin,avGFP,5,3.941,0.010
+w/o round-robin,Ube4b,5,5.052,0.801
+w/o round-robin,GB1,5,2.317,0.299
+w/o round-robin,Bgl3,5,1.853,0.216
+w/o visitation count,avGFP,5,3.960,0.014
+w/o visitation count,Ube4b,5,5.016,1.485
+w/o visitation count,GB1,5,2.562,0.000
+w/o visitation count,Bgl3,5,1.910,0.332
+w/o position novelty,avGFP,5,3.961,0.013
+w/o position novelty,Ube4b,5,4.767,0.948
+w/o position novelty,GB1,5,2.659,0.479
+w/o position novelty,Bgl3,5,1.857,0.405

@@ -1,0 +1,13 @@
+# Pinned loosely: any recent version of these works. torch is CPU-only here --
+# the reward MLPs and the optional ESM-2 novelty term both run fine on CPU.
+numpy
+pandas
+scipy
+torch
+transformers
+fair-esm
+biopython
+openai
+python-dotenv
+tqdm
+matplotlib
